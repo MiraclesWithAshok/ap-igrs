@@ -1,0 +1,258 @@
+.fee-calculator-screen{
+    width:100%;
+    height:100vh;
+    background-color: rgb(205, 199, 199);
+
+}
+.fee-calculator-screen .fee-calculator-container{
+    width:95%;
+    height:400px;
+    margin:0px auto;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-first-container{
+background-color: red;
+display: flex;
+justify-content: space-between;
+
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-first-container .fee-calculator-first-left-container{
+    width:50%;
+    height:100%;
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-first-container .fee-calculator-first-left-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-first-container .fee-calculator-first-left-container select{
+    width:90%;
+    height:38px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px rgb(144, 139, 139);
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-first-container .fee-calculator-first-right-container{
+      width:50%;
+    height:100%;
+    background-color: yellow;
+     display: flex;
+    flex-direction: column;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-first-container .fee-calculator-first-right-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-first-container .fee-calculator-first-right-container select{
+    width:90%;
+    height:38px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px rgb(144, 139, 139);
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-second-container{
+background-color: blue;
+display: flex;
+
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-second-container .fee-calculator-second-left-container{
+    width:35%;
+    height:100%;
+    background-color: brown;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-second-container .fee-calculator-second-left-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-second-container .fee-calculator-second-left-container input{
+width:95%;
+height:26px;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-second-container .fee-calculator-second-right-container{
+    width:70%;
+    height:100%;
+    background-color: bisque;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-second-container .fee-calculator-second-right-container label{
+font-size: 20px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-second-container .fee-calculator-second-right-container input{
+/* width:90%; */
+
+}
+/* bbbbb*/
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container{
+background-color: red;
+display: flex;
+/* justify-content: space-between; */
+flex-direction: column;
+gap:20px;
+
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-up-container{
+    width:100%;
+    height:50%;
+    background-color: green;
+    display: flex;
+    flex-direction: row;
+}
+
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-up-container .fee-calculator-third-up-left-container{
+    width:50%;
+    height:100%;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-up-container .fee-calculator-third-up-right-container{
+      width:50%;
+    height:100%;
+    background-color: yellow;
+     /* display: flex; */
+    /* flex-direction: column; */
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-up-container .fee-calculator-third-up-left-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-up-container .fee-calculator-third-up-left-container select{
+    width:90%;
+    height:38px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px rgb(144, 139, 139);
+}
+/* .fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-up-right-container{
+      width:50%;
+    height:100%;
+    background-color: yellow;
+     display: flex;
+    flex-direction: column;
+} */
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container  .fee-calculator-third-up-container .fee-calculator-third-up-right-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container  .fee-calculator-third-up-container .fee-calculator-third-up-right-container select{
+    width:90%;
+    height:38px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px rgb(144, 139, 139);
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-down-container{
+    width:100%;
+    height:50%;
+    display: flex;
+
+
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-down-container .fee-calculator-third-down-left-container{
+    width:50%;
+    height:100%;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-down-container .fee-calculator-third-down-right-container{
+      width:50%;
+    height:100%;
+    background-color: yellow;
+     /* display: flex; */
+    /* flex-direction: column; */
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-down-container .fee-calculator-third-down-left-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-down-container .fee-calculator-third-down-left-container select{
+    width:90%;
+    height:38px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px rgb(144, 139, 139);
+}
+
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-down-container .fee-calculator-third-down-right-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-third-container  .fee-calculator-third-down-container .fee-calculator-third-down-right-container select{
+    width:90%;
+    height:38px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px rgb(144, 139, 139);
+}
+
+/*fourth*/
+
+
+.fee-calculator-screen .fee-calculator-container .fee-calculator-fourth-container{
+background-color: red;
+display: flex;
+/* justify-content: space-between; */
+flex-direction: column;
+/* gap:20px; */
+
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-fourth-container .fee-calculator-fourth-up-container{
+    width:100%;
+    height:50%;
+    background-color: green;
+    display: flex;
+    flex-direction: row;
+}
+
+.fee-calculator-screen .fee-calculator-container .fee-calculator-fourth-container .fee-calculator-fourth-up-container .fee-calculator-fourth-up-left-container{
+    width:50%;
+    height:100%;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-fourth-container .fee-calculator-fourth-up-container .fee-calculator-fourth-up-right-container{
+      width:50%;
+    height:100%;
+    background-color: yellow;
+     /* display: flex; */
+    /* flex-direction: column; */
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-fourth-container .fee-calculator-fourth-up-container .fee-calculator-fourth-up-left-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-fourth-container .fee-calculator-fourth-up-container .fee-calculator-fourth-up-left-container select{
+    width:90%;
+    height:38px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px rgb(144, 139, 139);
+}
+/* .fee-calculator-screen .fee-calculator-container .fee-calculator-third-container .fee-calculator-third-up-right-container{
+      width:50%;
+    height:100%;
+    background-color: yellow;
+     display: flex;
+    flex-direction: column;
+} */
+.fee-calculator-screen .fee-calculator-container .fee-calculator-fourth-container  .fee-calculator-fourth-up-container .fee-calculator-fourth-up-right-container span{
+font-size: 13px;
+font-weight: 500;
+}
+.fee-calculator-screen .fee-calculator-container .fee-calculator-fourth-container  .fee-calculator-fourth-up-container .fee-calculator-fourth-up-right-container select{
+    width:90%;
+    height:38px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px rgb(144, 139, 139);
+}
+/* proceed button*/
+.fee-calculator-proceed-container{
+    background-color: aqua;
+    display: flex;
+    justify-content: end;
+}
+.fee-calculator-proceed-container input{
+    width:130px;
+    height:38px;
+    background-color:#0b5a9b;
+    color:white;
+    font-size: 15px;
+    font-weight: 700;
+    outline:none;
+    border: none;
+    box-shadow: 0px 0px 5px rgb(163, 150, 150);
+    border-radius: 4px;
+}

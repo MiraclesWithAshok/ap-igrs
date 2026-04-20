@@ -1,0 +1,105 @@
+.sideBar-screen{
+    width:100%;
+    height:100vh;
+    background-color: red;
+      position: relative;
+}
+.sideBar-screen .sideBar-container{
+     width:50%;
+    height:100%;
+    background-color: blue;
+    position: relative;
+   display: flex;
+    gap:10px;
+    flex-direction: column; 
+    
+
+
+}
+.sideBar-screen .sideBar-container .sideBar-click-show-container  {
+
+
+  background-color: yellow;
+  /* display: inline-block;   */
+  /* display: flex; */
+  /* justify-content: center; */
+
+}
+.sideBar-screen .sideBar-container .sideBar-click-show-container span{
+  font-size: 50px;
+}
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container{
+    width:60%;
+    height:90%;
+    background-color: green;
+    width:fit-content;
+    
+     position: absolute;
+  top: 0;
+  left: 0;
+    /* position: absolute; */
+   /* top:50px; */
+ transition: transform 0.3s ease-in-out; /* animate the transform */
+  transform: translateX(-100%);
+  z-index: 2;
+     
+    
+}
+
+
+
+
+
+
+
+
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container.show {
+  transform: translateX(0);
+}
+.sideBar-backdrop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(128, 128, 128, 0.6); /* grey transparent */
+  z-index: 1;
+}
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container.show .items-container li{
+  background-color: red;
+  /* width:fit-content; */
+
+}
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container.show .items-container li>div{
+  background-color:white;
+  /* font-size: 20px; */
+    font-size: 10px;
+}
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container.show .items-container li>ul{
+  background-color: skyblue;
+
+}
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container.show .items-container li>ul>li>div{
+  background-color: antiquewhite;
+    font-size: 20px;
+}
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container.show .items-container li>ul>li>ul{
+
+  background-color: blueviolet;
+}
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container.show .items-container li>ul>li>ul>li>div{
+
+  background-color: brown;
+  /* width:fit-content; */
+      font-size: 30px;
+      white-space: nowrap;
+}
+.sideBar-screen .sideBar-container .sideBar-whiteBar-container.show .items-container li>ul>li>ul>li>ul>li>div{
+
+  background-color: brown;
+      font-size: 40px;
+      white-space: nowrap;
+}
+
+
+

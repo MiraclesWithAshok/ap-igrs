@@ -1,0 +1,40 @@
+.all{
+    width:100%;
+    height:110px;
+    background-color: red;
+    display: flex;
+    /* flex-direction: colmn; */
+    /* transition: linear 0.3s ease-in; */
+}
+.all .one{
+    /* width:200px; */
+    height:100px;
+    background-color: green;
+
+}
+.all .four{
+    /* width:200px; */
+    height:100px;
+    background-color:blue;
+
+}
+.all .three{
+    /* width:200px; */
+    height:100px;
+    background-color: yellow;
+
+}
+@media (max-width:800px){
+    .all{
+        flex-direction:column;
+    }
+}
+@media (min-width:801px){
+    .all{
+        flex-direction:row;
+    }
+    .one,.three,.four{
+        width:33.3%;
+    }
+   
+}

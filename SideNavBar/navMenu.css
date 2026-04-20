@@ -1,0 +1,98 @@
+.navmenu-screen{
+    width:100%;
+    height:100vh;
+    /* background-color: red; */
+}
+.navmenu-screen .navmenu-container{
+    width:100%;
+    height:40px;
+    display: flex;
+      /* justify-content: center; */
+    /* justify-content: space-between; */
+    
+    gap:10px;
+    background:linear-gradient(to right,rgb(100, 100, 226),white);
+
+     
+}
+.navmenu-screen .navmenu-container .navmenu-home{
+   /* width:30px; */
+   /* height:20px; */
+   display: inline-block;
+   
+   background-color: rgb(89, 0, 255);
+    color:white;
+   display: flex;
+   align-items: center;
+    position: relative;
+  
+  
+   transition: .5s ease;
+   &:hover{
+    width:40px;
+    height:40px;
+    background-color: grey;
+   }
+
+ 
+    
+}
+.navmenu-screen .navmenu-container .navmenu-about{
+   /* height:20px; */
+   display: inline-block;
+   color:white;
+
+   background-color:black;
+      display: flex; 
+    align-items: center;
+     position: relative;
+}
+.navmenu-screen .navmenu-container .navmenu-show-div1{
+    width:100px;
+    height:100px;
+    background-color: green;
+    position: absolute;
+    top:100%;
+
+}
+.navmenu-screen .navmenu-container .navmenu-show-div2{
+    width:100px;
+    height:100px;
+    background-color:white;
+    position: absolute;
+    top:100%;
+
+}
+.navmenu-screen .navmenu-container .navmenu{
+    display: flex;
+     position: relative;/* ecchina evvakapoina emi kadhu anta suppose enko child ecchi dhaniki position absolute ani esthe a appduu rendu overlap avuthae ala avvakunda undataniki main parent ki relative ani ecchamu */
+    
+    gap:10px;
+    background-color: green;
+    justify-content: center;
+    align-items: center;/* ah div lu ah green lo arrange avuthae*/
+}
+.navmenu-screen .navmenu-container .navmenu .navmenu-extra-content{
+    width:100px;
+    height:100px;
+    background-color: blue;
+    position: absolute;
+    top:100%;
+    left:5px;
+   
+
+}
+.navmenu-screen .navmenu-container .navmenu .each-navmenu{
+    background-color: white;
+     position: relative;
+    /* width:70px;
+    height:30px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left:10px;
+   
+    &:hover{
+        background-color: grey;
+    }
+}

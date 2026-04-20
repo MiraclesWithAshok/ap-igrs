@@ -1,0 +1,178 @@
+.card-prime-screen{
+     width:100%;
+    height:100vh;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px auto;
+
+}
+.card-prime-screen .card-prime-container{
+     width:600px;
+    height:300px;
+    background-color:white;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px rgb(154, 149, 149);
+    display: flex;
+    flex-direction:column;
+    gap:10px;
+
+}
+.card-prime-screen .card-prime-container .card-prime-heading{
+    width:100%;
+    height:30px;
+        /* background-color: red; */
+
+}
+.card-prime-screen .card-prime-container .card-prime-heading span{
+    font-size: 30px;
+    /* color: #0880c5 !important; */
+    color: #0880c5;
+
+}
+.card-prime-screen .card-prime-container .card-prime-user-login-heading{
+       width:100%;
+    height:30px;
+        /* background-color: red;  */
+}
+.card-prime-screen .card-prime-container .card-prime-user-login-heading span{
+/* font-family: Montserrat; */
+    /* font-style: normal; */
+    font-weight: 700;
+    font-size: 26px;
+    color: #3668a1;
+    /* margin-bottom: 17px; */
+}
+
+.card-prime-screen .card-prime-container .card-prime-input-container{
+        width:100%;
+    /* height:100px; */
+    /* background-color:black; */
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    /* margin-left: 10px; */
+
+}
+.card-prime-screen .card-prime-container .card-prime-input-container .card-prime-radio-buttons{
+    width:100%;
+    height:30px;
+    /* background-color: red; */
+}
+.card-prime-screen .card-prime-container .card-prime-input-container .card-prime-input{
+
+}
+.card-prime-screen .card-prime-container .card-prime-input-container .card-prime-input input{
+     width:400px;
+    height:35px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px grey;
+    margin-left: 10px;/*  this is all gap ela ravali...*/
+}
+.card-prime-screen .card-prime-container .card-prime-submit-container{
+    width:100%;
+    height:70px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-evenly; */ 
+}
+.card-prime-screen .card-prime-container .card-prime-submit-container .card-prime-otp{
+   width:50%;
+    height:100%;
+    /* background-color: white; */
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;  
+}
+.card-prime-screen .card-prime-container .card-prime-submit-container .card-prime-otp button{
+ width:150px;
+    height:40px;
+    background:linear-gradient(to right,blue,skyblue);
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 40px;/* lopala nundi kindhaki ravadam*/
+margin-left:10px;
+}
+.card-prime-screen .card-prime-container .card-prime-submit-container .card-prime-submit{
+   width:50%;
+    height:100%;
+    /* background-color: green; */
+    display: flex;
+    flex-direction: column;
+    text-align: end;
+    /* justify-content: center; */  
+}
+.card-prime-screen .card-prime-container .card-prime-submit-container .card-prime-submit .card-prime-submit-content{
+    width:100%;
+    height:50%; 
+}
+.card-prime-screen .card-prime-container .card-prime-submit-container .card-prime-submit .card-prime-submit-content span{
+     font-size: 15px;
+    line-height: 40px; 
+}
+.card-prime-screen .card-prime-container .card-prime-submit-container .card-prime-submit .card-prime-submit-link{
+    font-size: 19px;
+    line-height: 30px;
+}
+.card-prime-screen .card-prime-container .card-prime-submit-container .card-prime-submit .card-prime-submit-link span{
+    color:#3668a1;
+}
+
+
+    /* .circular-container {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, white 60%, #e0ecf7 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      border: 10px solid #d1e3f8;
+       width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: linear-gradient(to bottom, white 50%, #d7ebfd 50%);
+      border: 10px solid #c8dff8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .image-inside {
+      width: 90%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 10px;
+    } */
+    .circle-border {
+  padding: 10px; /* border thickness */
+  border-radius: 50%;
+  background-color: #c8dff8; 
+  display: inline-block;
+}
+
+.circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: dotted;
+  background: linear-gradient(circle, white 50%, #d7ebfd 50%);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+

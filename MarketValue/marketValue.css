@@ -1,0 +1,72 @@
+.market-value-screen{
+    width:100%;
+    height:100vh;
+    /* background-color: red; */
+
+}
+.market-value-screen .market-value-container{
+    width:400px;
+    height:300px;
+    background-color: white;
+    box-shadow: 0px 0px 5px rgb(195, 187, 187);
+  
+}
+.market-value-screen .market-value-container .market-value-district-container{
+    width:100%;
+    height:50px;
+    display: flex;
+    gap:10px;
+    /* justify-content: center; */
+    align-items: center;
+}
+.market-value-screen .market-value-container .market-value-district-container label{
+    font-size: 18px;
+    font-weight: 400;
+}
+.market-value-screen .market-value-container .market-value-district-container select{
+    width:220px;
+    height:35px;
+    outline: none;
+    border-radius: 3px;
+    font-size: 17px;
+}
+
+.market-value-screen .market-value-container .market-value-sro-container{
+    width:100%;
+    height:50px;
+    display: flex;
+    gap:10px;
+    align-items: center;
+}
+.market-value-screen .market-value-container .market-value-sro-container label{
+    font-size: 18px;
+    font-weight: 400;
+}
+.market-value-screen .market-value-container .market-value-sro-container select{
+    width:220px;
+    height:35px;
+    outline: none;
+    border-radius: 3px;
+    font-size: 17px;
+}
+.market-value-screen .market-value-container .market-value-submit-container{
+    width:100%;
+    height:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.market-value-screen .market-value-container .market-value-submit-container input{
+    width:80px;
+    height:35px;
+    border-radius: 3px;
+    outline: none;
+    border: none;
+    background-color: rgb(73, 130, 229);
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+
+
+}

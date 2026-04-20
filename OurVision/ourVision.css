@@ -1,0 +1,163 @@
+.ourVision-container{
+    width:100%;
+    height:450px;
+    background-color: red;
+}
+.ourVision-container .ourVision-first-container{
+  background:linear-gradient(to right,#194e87,#0fca66);
+width:100%;
+/* max-height:30%; */
+display: flex;
+/* flex-direction: column; */
+/* display: inline-block; */
+
+}
+.ourVision-container .ourVision-first-container .ourVision-first-left-container{
+    width:40%;
+    
+/* background-color:greenyellow; */
+display: flex;
+/* align-items: center; */
+}
+.ourVision-container .ourVision-first-container .ourVision-first-left-container span{
+text-transform: uppercase;
+font-size: 42px;
+white-space: nowrap;
+font-weight: 700;
+color:white;
+padding:20px;
+line-height: 100px;
+}
+
+ .ourVision-container .ourVision-first-container .ourVision-first-right-container{
+/* background-color: black; */
+width:60%;
+ padding:20px 20px 20px 30px;
+  position: relative;
+ }
+ 
+.ourVision-container .ourVision-first-container .ourVision-first-right-container span{
+      font-size: 18px;
+    line-height: 30px;
+    font-weight: 400;
+    color: #fff; 
+    /* white-space: normal; */
+  
+   
+    /* margin-top: 30px; */
+}
+ .ourVision-container .ourVision-first-container .ourVision-first-right-container span:after{
+position: absolute;
+top:27px;
+left:10px;
+content: "";
+width:5px;
+height:60px;
+background-color: orange;
+  }
+
+
+.ourVision-container .ourVision-second-container{
+/* background-color: blue; */
+width:100%;
+height:70%;
+display: flex;
+flex-direction: row;
+
+}
+.ourVision-container .ourVision-second-container .ourVision-second-left-container{
+width:30%;
+height:100%;
+/* background-color: green; */
+
+}
+
+.ourVision-container .ourVision-second-container .ourVision-second-left-container .ourVision-second-left-img-container{
+width:95%;
+height:95%;
+background-color: white;
+box-shadow: 5px 5px 0px skyblue;
+/* border:1px solid black; */
+margin:3px;
+}
+.ourVision-container .ourVision-second-container .ourVision-second-left-container .ourVision-second-left-img-container img{
+    width:100%;
+    height:100%;
+}
+.ourVision-container .ourVision-second-container .ourVision-second-middle-container{
+width:50%;
+height:100%;
+/* background-color: yellow; */
+}
+.ourVision-container .ourVision-second-container .ourVision-second-middle-container .ourVision-second-middle-inner-container{
+    width:100%;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+}
+.ourVision-container .ourVision-second-container .ourVision-second-middle-container .ourVision-second-middle-inner-container span{
+    font-size: 25px;
+    white-space: nowrap;
+    font-weight: 500;
+
+}
+.ourVision-container .ourVision-second-container .ourVision-second-middle-container .ourVision-second-middle-inner-container p{
+    font-size: 18px;
+    position: relative;
+    padding-left:20px;
+    
+}
+.ourVision-container .ourVision-second-container .ourVision-second-middle-container .ourVision-second-middle-inner-container p a{
+    color:red;
+}
+.ourVision-container .ourVision-second-container .ourVision-second-middle-container .ourVision-second-middle-inner-container p:after{
+    position: absolute;
+    top:0px;
+    left:10px;
+content:"";
+width:3px;
+height:60px;
+background-color: white;
+}
+.ourVision-container .ourVision-second-container .ourVision-second-right-container{
+width:20%;
+height:100%;
+background-color:white;
+}
+.ourVision-container .ourVision-second-container .ourVision-second-right-container .ourVision-second-right-inner-container{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.ourVision-container .ourVision-second-container .ourVision-second-right-container .ourVision-second-right-inner-container span{
+    font-size: 25px;
+    font-weight:500;
+     padding-left: 30px;
+    
+}
+.ourVision-container .ourVision-second-container .ourVision-second-right-container .ourVision-second-right-inner-container ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    white-space: nowrap;
+    margin: 0px;
+    padding: 0px;
+    position: relative;
+
+}
+.ourVision-container .ourVision-second-container .ourVision-second-right-container .ourVision-second-right-inner-container ul li{
+    font-size: 20px;
+       font-weight:400;
+       padding-left: 30px;
+
+}
+.ourVision-container .ourVision-second-container .ourVision-second-right-container .ourVision-second-right-inner-container ul:after{
+position: absolute;
+top:30px;
+left:10px;
+content: "";
+width:3px;
+height:80%;
+background-color: orange;
+}

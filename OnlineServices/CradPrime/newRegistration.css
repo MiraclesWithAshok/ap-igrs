@@ -1,0 +1,140 @@
+.prime-screen{
+    width:100%;
+    height:100vh;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px auto;
+    /* gap: 10px; */
+}
+.prime-screen .prime-container{
+    width:600px;
+    height:500px;
+    /* background-color:black; */
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px rgb(154, 149, 149);
+    display: flex;
+    flex-direction:column;
+    gap:10px;
+}
+.prime-container .prime-heading{
+    width:100%;
+    height:30px;
+    /* background-color: red; */
+
+}
+.prime-container .prime-heading span{
+    font-size: 30px;
+    color: #3668a1;
+    font-weight: 700;
+    /* margin-bottom: px; */
+        font-family: Montserrat;
+        margin-left: 10px;
+
+}
+.prime-input-container{
+    width:100%;
+    /* height:100px; */
+    /* background-color:black; */
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    /* margin-left: 10px; */
+
+}
+.prime-input-container .prime-input-heading{
+    /* width:50%; */
+    height:100%;
+   
+    /* background-color: white; */
+}
+.prime-input-container .prime-input-heading span{
+     padding-left: 10px;
+    font-size: 15px;
+
+}
+.prime-input-container .prime-input{
+    /* width:50%; */
+    height:100%;
+    
+    /* background-color: green; */
+}
+.prime-input-container .prime-input input{
+    width:400px;
+    height:35px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px grey;
+    margin-left: 10px;/*  this is all gap ela ravali...*/
+}
+.prime-alert-content{
+    /* background-color: red; */
+}
+.prime-alert-content span{
+    color:red;
+    font-weight: 500;
+    margin-left: 10px;
+    
+
+}
+.prime-submit-container{
+    width:100%;
+    height:70px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-evenly; */
+}
+.prime-submit-container .prime-otp{
+    width:50%;
+    height:100%;
+    /* background-color: white; */
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+
+}
+.prime-submit-container .prime-otp button{
+    width:150px;
+    height:40px;
+    background:linear-gradient(to right,blue,skyblue);
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 40px;/* lopala nundi kindhaki ravadam*/
+margin-left:10px;
+}
+
+.prime-submit-container .prime-submit{
+    width:50%;
+    height:100%;
+    /* background-color: green; */
+    display: flex;
+    flex-direction: column;
+    text-align: end;
+    /* justify-content: center; */
+}
+.prime-submit-container .prime-submit .prime-submit-content{
+    width:100%;
+    height:50%;
+    /* background-color: white; */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* text-align: end; */
+}
+.prime-submit-container .prime-submit .prime-submit-content span{
+    /* text-align: end; */
+    font-size: 15px;
+    line-height: 40px;
+}
+.prime-submit-container .prime-submit .prime-submit-link{
+    font-size: 19px;
+    line-height: 30px;
+
+}

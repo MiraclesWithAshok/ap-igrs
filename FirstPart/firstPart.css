@@ -1,0 +1,67 @@
+.firstPart-screen{
+   
+    display: flex;
+    flex-direction:column;
+    align-items: flex-start;
+    /* gap:10px; */
+     position: relative;
+     /* justify-content: flex-start; */
+
+}
+.firstPart-screen .firstPart-heading-container{
+    width:100%;
+     position: fixed;          
+     /*  Header top lo fixed ga undali*/
+  top: 0;
+  left: 0;
+   z-index: 10;
+    background-color: white; 
+    overflow-y: hidden;
+
+   
+}
+.firstPart-screen .firstPart-navBar_container{
+    width:100%;
+    /* height:10px; */
+     position: fixed;
+     top:111px; 
+     /* margin-top: 10px; */
+     padding-top: 5px;        
+     /*   Header top lo fixed ga undali
+  /* top: 100; */
+    height:50px;
+   
+    
+   
+  left: 0;
+ /* position:sticky; */
+ /* top:30px; */
+    /* z-index:100; */
+     z-index: 10;
+        background-color: white; 
+     
+
+
+}
+.firstPart-screen .firstPart-scroll-container{
+     width:100%;
+    /* z-index: 0; */
+      flex: 1;/* shorthand grow shrink actually size*/
+  /* margin-left: 20px;        */
+     /* nav ki gap kosam */
+  margin-top: 161px;           /* header ni touch avvakunda space */
+  overflow-y: hidden;
+  height: calc(100vh - 100px);
+  z-index: 0;/* 👈 this brings it on top of header & navbar */
+    
+    
+}
+.firstPart-screen .firstPart-service-financial-container{
+  z-index: 0;
+  /* overflow-y: hidden; */
+  /* flex: 1; */
+}
+.firstPart-screen  .firstPart-footer{
+  position: fixed;
+  bottom: 0px;
+}

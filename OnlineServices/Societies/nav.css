@@ -1,0 +1,120 @@
+.tree-nav{
+    width:2000px;
+    height:1300px;
+    border:1px solid red;
+   
+
+
+}
+.tree-nav .cards{
+    width:50%;
+    min-width:1000px;
+    height:1000px;
+    border:1px solid black;
+
+}
+
+.tree-nav > ul{
+    display: flex;
+    /* display: inline-block; */
+flex-direction: row;
+gap:10px;
+list-style: none;
+ position: relative;
+ /* position: absolute; */
+
+/* position: relative; */
+
+}
+.tree-nav > ul > li >span{
+/* display: flex;
+
+//fisrt dhi
+flex-direction: row; */
+width:fit-content;
+
+background-color:rgb(152, 217, 22);
+/* position: absolute;  */
+
+   
+}
+.tree-nav > ul > li >ul{
+    display: flex;
+    display: block;
+    flex-direction: column;
+   
+    /* position: absolute; */
+    /* position: relative; */
+    /* right:0px; */
+    list-style: none;
+    margin-left: -20px;
+    /* left:0px; */
+    /* width:10px; */
+
+}
+.tree-nav > ul > li > ul > li > span {
+    /* width:150px; */
+    /* height:20px; */
+  color: orange;   /* 2nd level (ramya, radhika, potti, etc.) */
+  background-color:red;
+    display: inline-block;   /* box la behave cheyyadaniki */
+  width: 100px;
+  height: 20px;
+   /* line-height: 100px; */
+  /*second dhi*/
+  /* margin-left: -20px; */
+  /* list-style:disc; */
+  /* position: absolute; */
+  /* top:100%; */
+  /* right:0px; */
+  
+  /* position: relative; */
+}
+.tree-nav > ul > li > ul > li > ul{
+    background-color: green;
+    list-style: none;
+    position: absolute;
+    margin-left: 101px; /* radhika box width + gap */
+  margin-top: -20px;  /* vertically align with parent */
+  /* position: relative;  */
+
+}
+
+.tree-nav > ul > li > ul > li > ul > li > span {
+  color: purple;   /* 3rd level (rathnababu) */
+    /* background-color:green; */
+    /* position: absolute; */
+    /* bottom:0px; */
+    /* top:22px; */
+    /* top:0px; */
+    /* bottom: 0px; */
+    /* left:109px; */
+    /* display: flex; */
+    /* display:inline-block; */
+    list-style: none;
+}
+.tree-nav > ul > li > ul > li > ul > li >ul{
+     list-style: none;
+  /* display: inline-block;   */
+  
+  /* margin-left: 60px;      ravi box width (100px) + gap */
+  margin-top: -20px;       /* ravi span tho vertical align */
+  position: absolute;
+  position: relative;
+     /* background-color: red; */
+
+}
+.tree-nav > ul > li > ul > li > ul > li > ul > li {
+    background-color: white;
+    margin-left: 100px;
+}
+
+.tree-nav > ul > li > ul > li > ul > li > ul > li > span {
+ color: red;
+  /* background-color: skyblue; */
+  display: inline-block;
+  width: 50px;
+  height: 20px;
+}
+
+

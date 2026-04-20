@@ -1,0 +1,318 @@
+.main-container{
+    width:100%;
+    /* height:250px; */
+    /* background-color: red; */
+    /* display: flex; */
+
+
+}
+.first-main-container{
+    width:100%;
+    height:85px;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-around;
+}
+.left-first-main{
+    width:100%;
+    height:150px;
+    /* background-color: red; */
+    display: flex;
+    gap:10px;
+    margin-left:45px;
+    /* position: relative; */
+    
+
+
+}
+.left-first-main .left-img{
+    width:80px;
+    height:70px;
+    /* position: absolute; */
+    /* top:0px;
+    left:0px; */
+    /* background-color: white; */
+    
+
+}
+.left-first-main .left-img img{
+    width:100%;
+    height:100%;
+    margin-top: 10px;
+
+}
+
+.left-first-main .left-content{
+    height:70px;
+    display: flex;
+    flex-direction: column;
+    /* background-color: white; */
+    display: inline-block;
+    margin-top:10px;
+    margin-left: -2px;
+    /* position:absolute; */
+}
+.left-first-main .left-content .cm-name{
+    margin-top: -2px;
+    font-size: 15px;
+
+}
+.left-first-main .left-content .cm-prof{
+     margin-top: -7px;
+    font-size: 12px;
+
+}
+.left-first-main .left-content .cm-state{
+     margin-top: -3px;
+    font-size: 12px;
+
+}
+
+
+.middle-first-main{
+     width:100%;
+    height:150px;
+    /* background-color:green; */
+    display: flex;
+    gap:10px;
+
+}
+.middle-first-main .middle-img{
+   width:65px;
+    height:70px;
+    /* display: flex; */
+    margin-top:10px;
+
+    /* background-color: white; */
+}
+.middle-first-main .middle-img img{
+    width:100%;
+    height:100%;
+}
+.middle-first-main .middle-content{
+    /* background-color: white; */
+    display: flex;
+    justify-content: end;
+    /* display: inline-block; */
+    /* flex-direction: end; */
+    flex-direction: column;
+     /* margin-top:10px; */
+     height:70px;
+     margin-top: 10px;
+     margin-left:-2px;
+     /* position: relative; */
+     /* top:0px; */
+
+}
+.middle-first-main .middle-content .middle-heading{
+    /* position:absolute; */
+    /* top:-10px; */
+    /* left: */
+    
+    /* margin-top:-2px; */
+    font-size: 17.5px;
+    font-weight: 600;
+    display: flex;
+    justify-content: end;
+}
+.middle-first-main .middle-content .middle-sub-heading{
+/* position: absolute; */
+margin-top: -12px;
+font-size:14px;
+font-weight: 500;
+ display: flex;
+    justify-content: end;
+/* display: ; */
+}
+
+
+/* .middle-first-main .middle-content .middle-content-one {
+    display: flex;
+    justify-content: end;
+    border:1px solid black;
+    font-size: 15px;
+    font-weight: 600;
+    justify-content: center;
+    align-items: center;
+    
+
+} */
+/* .middle-first-main .middle-content .middle-content-two{
+    display: flex;
+    justify-content: end;
+    border:1px solid black; 
+    font-size: 12px;
+    font-weight: 500;
+} */
+
+.right-first-main{
+     width:100%;
+    height:150px;
+    /* background-color: red; */
+    display: flex;
+    gap:10px;
+    flex-direction: row-reverse;
+     margin-right:45px;
+
+}
+.right-first-main .right-img{
+     width:80px;
+    height:70px;
+
+}
+.right-first-main .right-img img{
+      width:100%;
+    height:100%;
+    margin-top: 10px;
+
+}
+.right-first-main .right-content{
+     height:70px;
+    display: flex;
+    /* flex-direction: flex-end; */
+    /* background-color: white; */
+    display: inline-block;
+    margin-top:10px;
+      margin-right: -2px;
+    /* justify-content:end; */
+    align-items: right;
+    /* background-color:black; */
+    /* color: white; */
+
+
+}
+.right-first-main .right-content .min-name{
+    margin-top: -2px;
+    font-size: 15px;
+     justify-content:end;
+     display: flex;
+
+}
+.right-first-main .right-content .min-prof{
+    display: flex;
+    /* flex-direction: end; */
+    /* background-color: red; */
+    /* justify-content: end; */
+     margin-top: -7px;
+    font-size: 12px;
+     justify-content:end;
+
+}
+.right-first-main .right-content .min-state{
+     margin-top: -3px;
+    font-size: 12px;
+    display: flex;
+     justify-content:end;
+
+}
+
+.second-main-container{
+    width:100%;
+    /* height:100px; */
+    display: flex;
+    justify-content: end;
+    gap:90px;
+    
+
+
+}
+.second-main-container .customer-numbers{
+    /* width:200px; */
+    /* margin-left:10px; */
+    display: flex;
+    /* display: inline-block; */
+    flex-direction: row;
+    /* gap:10px; */
+    /* border:1px solid red; */
+    gap:5px;
+    /* justify-content: center; */
+    /* align-items: center; */
+
+
+}
+.second-main-container .customer-numbers .help-button{
+ width:160px;
+    height:26px;
+    border-radius:4px;
+    border: none;
+
+    background-color: #0b5a9b;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.second-main-container .customer-numbers .ask-button{
+ width:160px;
+    height:26px;
+    border-radius:4px;
+    border: none;
+
+    background-color:red;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.second-main-container .customer-enterns{
+     display: flex;
+    /* display: inline-block; */
+    /* flex-direction: row; */
+    /* gap:10px; */
+    /* border:1px solid red; */
+    margin-right: 70px;
+    gap:5px;
+    
+    /* justify-content: end; */
+    
+
+}
+
+.second-main-container .customer-enterns .dep-login
+{
+    width:160px;
+    height:26px;
+    border-radius:4px;
+    border: none;
+
+    background-color: #0b5a9b;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap:10px; */
+}
+.second-main-container .customer-enterns .ven-login
+{
+    width:160px;
+    height:26px;
+    border-radius:4px;
+    border: none;
+
+    background-color: #0b5a9b;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-right: 10px; */
+
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,23 @@
+.service-ease-screen{
+   width:100%;
+   /* height:60vh; *//* oka dhani kinhda height height ni base cesukoni vasthundhi..100vh height oka dhani kinha oka box antha space vasthundhi*/
+   background-color: red;
+   display: grid;
+   /* grid-template-columns: repeat(7,210px); */
+   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+
+  /* display: flex; */
+  /* gap:10px; */
+
+    
+
+}
+@media (max-width: 1010px) {
+  .service-ease-screen {
+    grid-template-columns: repeat(1, 210px);
+  }
+}
+
+/* When screen width <= 750px → show 2 columns */
+
+ 

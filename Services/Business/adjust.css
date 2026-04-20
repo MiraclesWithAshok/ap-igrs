@@ -1,0 +1,54 @@
+.parent {
+  display: flex;
+  flex-wrap: wrap;
+  width: 300px;
+  box-sizing: border-box;
+  gap: 10px;
+  background-color: rgb(33, 205, 205);
+}
+
+.red-div {
+  background-color: red;
+  padding: 10px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;/* edhi dheniki*/
+  max-width: 100%;
+}
+
+.blue-div {
+  background-color: blue;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  white-space: nowrap; /* edhi kidhaki voddhu ani cheppadaniki  dhiniki nikiu kindhaki kavali ante appudu  niku word break anedhi use avuthundhi adhi kuda normal pettukunnapudu*/
+  max-width: 100%;
+   /* white-space: normal;  ante kindhaki rammanai nowrap antte kindhaki ravoddhu ani word break kuda link wrap ki i mean white space ane dhaniki */
+   /* word-break: break-word; */
+
+  /* content width */ 
+}
+
+.black-div {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  box-sizing: border-box;
+  flex-shrink: 0;/* edhi dheniki */
+  display: flex;
+  align-items: flex-start;
+  max-width: 100%;
+  flex-direction: column; 
+  /* important for green to grow downward  dhani use enti flex column dhaniki*/
+}
+
+.green-div {
+  background-color:green;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  display: inline-block; /* e4dhi dheniki */
+  white-space: normal; /* allow wrap */
+  word-break: break-word; /* force break if needed */
+  max-width: 100%; /* don't overflow black div */
+}
